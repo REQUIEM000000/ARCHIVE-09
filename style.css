@@ -1,4 +1,6 @@
 
+/* ACCESS PORTAL */
+
 [hidden] {
   display: none !important;
 }
@@ -8,6 +10,11 @@
   flex-wrap: wrap;
   gap: 15px;
   margin-top: 35px;
+}
+
+.portal-options button {
+  flex: 1;
+  min-width: 190px;
 }
 
 .secondary-button {
@@ -20,12 +27,7 @@
 .secondary-button:hover {
   background: #191919;
   border-color: #777;
-  color: white;
-}
-
-.portal-options button {
-  flex: 1;
-  min-width: 190px;
+  color: #fff;
 }
 
 #access-portal h1 {
