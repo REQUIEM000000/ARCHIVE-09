@@ -1,42 +1,51 @@
 
-const homepage = document.getElementById("homepage");
-const portal = document.getElementById("access-portal");
+document.addEventListener("DOMContentLoaded", function () {
 
-const accessButton = document.getElementById("access-button");
-const registerButton = document.getElementById("register-button");
-const loginButton = document.getElementById("login-button");
-const returnButton = document.getElementById("return-button");
+  const homepage = document.getElementById("homepage");
+  const portal = document.getElementById("access-portal");
 
-const portalMessage = document.getElementById("portal-message");
+  const accessButton = document.getElementById("access-button");
+  const registerButton = document.getElementById("register-button");
+  const loginButton = document.getElementById("login-button");
+  const returnButton = document.getElementById("return-button");
 
-accessButton.addEventListener("click", () => {
-  homepage.hidden = true;
-  portal.hidden = false;
+  const portalMessage = document.getElementById("portal-message");
 
-  portalMessage.innerHTML = `
-    <span>INCOMING TRANSMISSION // RAZIEL</span>
-    <p>"Welcome to the identity verification terminal."</p>
-    <p>"How shall we identify you?"</p>
-  `;
-});
+  if (!homepage || !portal || !accessButton) {
+    console.error("RAZIEL: Required interface elements are missing.");
+    return;
+  }
 
-registerButton.addEventListener("click", () => {
-  portalMessage.innerHTML = `
-    <span>RAZIEL // REGISTRATION</span>
-    <p>"A new identity, then. Interesting."</p>
-    <p>"Registration protocols are being prepared."</p>
-  `;
-});
+  accessButton.addEventListener("click", function () {
+    homepage.hidden = true;
+    portal.hidden = false;
 
-loginButton.addEventListener("click", () => {
-  portalMessage.innerHTML = `
-    <span>RAZIEL // IDENTIFICATION</span>
-    <p>"Returning, are we?"</p>
-    <p>"Identity verification is not yet connected."</p>
-  `;
-});
+    portalMessage.innerHTML = `
+      <span>INCOMING TRANSMISSION // RAZIEL</span>
+      <p>"Welcome to the identity verification terminal."</p>
+      <p>"How shall we identify you?"</p>
+    `;
+  });
 
-returnButton.addEventListener("click", () => {
-  portal.hidden = true;
-  homepage.hidden = false;
+  registerButton.addEventListener("click", function () {
+    portalMessage.innerHTML = `
+      <span>RAZIEL // REGISTRATION</span>
+      <p>"A new identity, then. Interesting."</p>
+      <p>"Registration protocols are being prepared."</p>
+    `;
+  });
+
+  loginButton.addEventListener("click", function () {
+    portalMessage.innerHTML = `
+      <span>RAZIEL // IDENTIFICATION</span>
+      <p>"Returning, are we?"</p>
+      <p>"Identity verification is not yet connected."</p>
+    `;
+  });
+
+  returnButton.addEventListener("click", function () {
+    portal.hidden = true;
+    homepage.hidden = false;
+  });
+
 });
