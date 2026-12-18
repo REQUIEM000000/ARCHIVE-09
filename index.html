@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -5,14 +6,16 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>ARCHIVE-09 | Restricted Access</title>
   <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
 </head>
+
 <body>
   <header>
     <div class="logo">ARCHIVE<span>-09</span></div>
     <div class="status">● SYSTEM OPERATIONAL</div>
   </header>
 
-  <main>
+  <main id="homepage">
     <p class="classification">// RESTRICTED DIGITAL ARCHIVE</p>
 
     <h1>YOU HAVE<br><span>FOUND US.</span></h1>
@@ -28,9 +31,7 @@
       <p>This archive is monitored. Your access attempt has been recorded.</p>
     </div>
 
-    <button onclick="alert('RAZIEL: Identity verification is not yet available.')">
-      REQUEST ACCESS →
-    </button>
+    <button id="access-button">REQUEST ACCESS →</button>
 
     <div class="message">
       <span>INCOMING MESSAGE // RAZIEL</span>
@@ -38,11 +39,34 @@
     </div>
   </main>
 
+  <main id="access-portal" hidden>
+    <p class="classification">// IDENTITY VERIFICATION</p>
+
+    <h1>ACCESS<br><span>TERMINAL.</span></h1>
+
+    <p class="description">
+      Identify yourself before proceeding.
+      The archive does not recognize anonymous visitors.
+    </p>
+
+    <div class="portal-options">
+      <button id="register-button">NEW IDENTITY →</button>
+      <button id="login-button">EXISTING IDENTITY →</button>
+    </div>
+
+    <div class="message" id="portal-message">
+      <span>INCOMING TRANSMISSION // RAZIEL</span>
+      <p>"Please select an identity verification method."</p>
+    </div>
+
+    <button id="return-button" class="secondary-button">
+      ← RETURN TO ENTRANCE
+    </button>
+  </main>
+
   <footer>
     ARCHIVE-09 // UNAUTHORIZED DISTRIBUTION PROHIBITED
-    <span>VERSION 0.1.0</span>
+    <span>VERSION 0.2.0</span>
   </footer>
 </body>
 </html>
-<link rel="stylesheet" href="style.css">
-<script src="script.js" defer></script>
